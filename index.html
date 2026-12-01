@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Unique Barber Unisex Salon | Panchsheel Pratishtha, Noida</title>
-<meta name="description" content="Haircuts, shaves and styling for men and women at Unique Barber Unisex Salon, Panchsheel Pratishtha, Noida. Open until 10 pm.">
+<meta name="description" content="Haircuts, keratin, hair spa and styling for men and women at Unique Barber Unisex Salon, Panchsheel Pratishtha, Noida. Open until 10 pm.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
@@ -45,6 +45,7 @@ h2{font-size:clamp(2.2rem,5vw,3.2rem);color:var(--navy);margin-bottom:24px}
 .list span{color:#5b6579;font-size:.95rem}
 .note{margin-top:18px;color:#5b6579;font-size:.95rem}
 .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.gallery img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px}
 .ph{aspect-ratio:1;background:#e3e9f2;border:2px dashed #9aa7bd;border-radius:6px;display:grid;place-items:center;text-align:center;padding:12px;color:#5b6579;font-size:.9rem}
 .contact{display:grid;gap:32px;grid-template-columns:1fr 1fr}
 form{background:#fff;border:1px solid var(--line);padding:22px;border-radius:6px}
@@ -69,7 +70,7 @@ footer a{color:#fff}
   <div class="hero">
     <div class="wrap">
       <h1>Sharp cuts for everyone</h1>
-      <p>Haircuts, shaves and styling for men and women, inside Panchsheel Pratishtha, Noida. Open until 10 pm.</p>
+      <p>Haircuts, keratin, hair spa and styling for men and women, in Panchsheel Pratishtha, Sector 75, Noida. Open until 10 pm.</p>
       <a class="btn" href="#contact">Request an appointment</a>
       <a class="btn ghost" href="tel:+911204233164">Call +91 120 423 3164</a>
     </div>
@@ -81,11 +82,11 @@ footer a{color:#fff}
       <div>
         <h2>About the salon</h2>
         <!-- TODO: replace with the owner's own story (years open, team, specialities) after the interview -->
-        <p>Unique Barber Unisex Salon is a neighbourhood salon in Panchsheel Pratishtha, Noida. One place for the whole family: barber services for men and hair and beauty services for women.</p>
+        <p>Unique Barber Unisex Salon is a neighbourhood salon in Panchsheel Pratishtha, Noida. One place for the whole family: haircuts for men and women, keratin, hair spa and styling.</p>
         <p>Walk in, or send a request below and the team will call you to confirm a time.</p>
       </div>
       <dl class="facts">
-        <dt>Address</dt><dd>Tower 1, 1703, Panchsheel Pratishtha, Noida, Dadri, Uttar Pradesh</dd>
+        <dt>Address</dt><dd>Tower 1, 1703, Panchsheel Pratishtha, Sector 75, Noida, Uttar Pradesh</dd>
         <dt>Hours</dt><dd>Open daily, closes at 10 pm <!-- TODO: confirm opening time and weekly off day --></dd>
         <dt>Phone</dt><dd><a href="tel:+911204233164">+91 120 423 3164</a></dd>
         <dt>Instagram</dt><dd><a href="https://www.instagram.com/uniquebarberunisexsalon" target="_blank" rel="noopener">@uniquebarberunisexsalon</a></dd>
@@ -96,11 +97,7 @@ footer a{color:#fff}
   <section id="services" class="services">
     <div class="wrap">
       <h2>Services</h2>
-      <div class="tabs" role="tablist" aria-label="Service type">
-        <button class="tab" role="tab" aria-selected="true" data-t="men">Men</button>
-        <button class="tab" role="tab" aria-selected="false" data-t="women">Women</button>
-      </div>
-      <ul class="list" id="svc"></ul>
+      <ul class="list"><li><strong>Haircut</strong><span>Men and women</span></li><li><strong>Hair keratin</strong><span>Ask in salon</span></li><li><strong>Hair spa</strong><span>Ask in salon</span></li><li><strong>Hair styling</strong><span>Curls, blow-dry and more</span></li></ul>
       <!-- TODO: replace this list and the price note with the owner's real service menu -->
       <p class="note">Prices are shared at the salon or on the phone. Ask when you call.</p>
     </div>
@@ -111,9 +108,9 @@ footer a{color:#fff}
       <h2>Gallery</h2>
       <div class="gallery">
         <!-- TODO: swap each .ph for <img src="images/work-1.jpg" alt="..."> using photos the owner approves -->
-        <div class="ph">Photo: haircut</div><div class="ph">Photo: beard styling</div><div class="ph">Photo: salon interior</div><div class="ph">Photo: hair colour</div>
+        <img src="images/work-1.jpg" alt="Layered haircut with soft curls at the salon" loading="lazy"><img src="images/work-2.jpg" alt="Smooth straightened hair after a keratin style" loading="lazy"><img src="images/work-3.jpg" alt="Men's textured haircut with fade and a line design" loading="lazy"><img src="images/work-4.jpg" alt="Long voluminous curls styled at the salon" loading="lazy">
       </div>
-      <p class="note">See recent work on <a href="https://www.instagram.com/uniquebarberunisexsalon" target="_blank" rel="noopener">Instagram</a>.</p>
+      <p class="note">Photos from the salon's Instagram. See more on <a href="https://www.instagram.com/uniquebarberunisexsalon" target="_blank" rel="noopener">Instagram</a>.</p>
     </div>
   </section>
 
@@ -127,7 +124,7 @@ footer a{color:#fff}
       </div>
       <form id="f" novalidate>
         <label>Your name<input id="n" required autocomplete="name"></label>
-        <label>Service<select id="s"><option>Haircut</option><option>Beard trim or shave</option><option>Hair colour</option><option>Facial or cleanup</option><option>Other</option></select></label>
+        <label>Service<select id="s"><option>Haircut</option><option>Hair keratin</option><option>Hair spa</option><option>Hair styling</option><option>Other</option></select></label>
         <label>Preferred day and time<input id="t" placeholder="e.g. Saturday, 6 pm" required></label>
         <button class="btn" type="submit">Send request</button>
         <div id="result" role="status"></div>
@@ -141,18 +138,6 @@ footer a{color:#fff}
 </footer>
 
 <script>
-var data={
-  men:[["Haircut","Ask in salon"],["Beard trim and shaping","Ask in salon"],["Clean shave","Ask in salon"],["Head massage","Ask in salon"]],
-  women:[["Haircut and styling","Ask in salon"],["Hair colour","Ask in salon"],["Facial and cleanup","Ask in salon"],["Threading and waxing","Ask in salon"]]
-};
-var ul=document.getElementById("svc"),tabs=document.querySelectorAll(".tab");
-function show(k){
-  ul.innerHTML="";
-  data[k].forEach(function(r){var li=document.createElement("li");li.innerHTML="<strong></strong><span></span>";li.firstChild.textContent=r[0];li.lastChild.textContent=r[1];ul.appendChild(li)});
-  tabs.forEach(function(b){b.setAttribute("aria-selected",b.dataset.t===k)});
-}
-tabs.forEach(function(b){b.addEventListener("click",function(){show(b.dataset.t)})});
-show("men");
 document.getElementById("f").addEventListener("submit",function(e){
   e.preventDefault();
   var n=document.getElementById("n").value.trim(),t=document.getElementById("t").value.trim(),s=document.getElementById("s").value,r=document.getElementById("result");
